@@ -1,26 +1,18 @@
 # The Battle of the Apps (BOTA)
 
- _Last update: December 12, 2025_
+ _Last update: December 12, 2026_
 
-<table cellpadding="0" style="height:100%;">
-  <tr valign="top">
-    <td>
-      <p>The BOTA competition will allow you to showcase your app and compete with other teams for substantial prizes. 
-      Your course grade will not be affected by whether you participate in BOTA or how your demo goes. 
-      So, you might ask, why participate? 
-      The reason is that this is the culmination of your project, and it would be the first time you get to demo what you built in front of a big audience. 
-      It is just plain cool and super satisfying to cap off this significant investment with a public demo.</p>
-      <p>The competition starts at <b>10:00</b> sharp, on <b>Friday 19.12.2025</b> in <a href="https://plan.epfl.ch/?room==STCC%207%208025">STCC Cloud C</a>.
-      Please come to Cloud C at 9:15 for an end-to-end test of your setup.
-      We will have to cut trials off at 9:45, to get the final preparations done.</p>
-    </td>
-    <td style="vertical-align: top;">
-      <a href="https://go.epfl.ch/bota24-short">
-        <img src="bota.png" style="height:100%; width:auto;" alt="Watch the trailer">
-      </a>
-    </td>
-  </tr>
-</table>
+<a href="https://go.epfl.ch/bota25"><img src="bota.jpg" align="right" height="200" alt="Watch the trailer"></a>
+
+The BOTA competition will allow you to showcase your app and compete with other teams for substantial prizes. 
+Your course grade will not be affected by whether you participate in BOTA or how your demo goes. 
+So, you might ask, why participate? 
+The reason is that this is the culmination of your project, and it would be the first time you get to demo what you built in front of a big audience. 
+It is just plain cool and super satisfying to cap off this significant investment with a public demo.
+
+The competition starts at **10:00** sharp, on **Friday 18.12.2026** in [STCC Cloud C](https://plan.epfl.ch/?room==STCC%207%208025).
+Please come to Cloud C at 9:15 for an end-to-end test of your setup.
+We will have to cut trials off at 9:45, to get the final preparations done.
 
 ## Demo
 
@@ -49,13 +41,13 @@ Discord might "steal" your mic, so if you need the phone's mic for your demo, te
 We recommend that you [enable "Show taps"](https://support.screenpal.com/portal/en/kb/articles/show-finger-taps-when-recording-on-your-android-device) beforehand, or adapt your demo script accordingly.
 
 It is essential that your demo be live and interactive; simply playing back a video of your demo is not acceptable.
-However, you are welcome to incorporate slides, videos, or other things in your demo.
+We encourage you to use props for the demo, and you are allowed to incorporate slides, videos, or other visuals.
 If you have special needs (e.g., play sound, or any non-standard setup), make sure you check with us well ahead of time to confirm that it is possible, and come before BOTA to test it out.
 
 >[!NOTE]
-> On stage, normal people get nervous, adrenaline spikes, and that makes hands tremble. This can make it hard to type on small screens, even if you can do it during practice.
+> On stage, normal people get nervous, their adrenaline spikes, and that makes hands tremble. This can make it hard to type on small screens, even if you can do it during practice.
 
-The BOTA will be video-recorded (here's [a video from last year](https://go.epfl.ch/bota24)).
+The BOTA will be video-recorded.
 If you do not wish to be video-recorded, please find an alternate team member to do the demo.
 
 ## Participation
@@ -95,9 +87,15 @@ There will be a panel of independent judges, consisting of industry professional
 Each judge will have a total of 30 points to distribute in the following way: 12 points to their top choice, 10 points to their 2nd choice, and 8 points to their 3rd choice.
 Together with their vote, they can submit feedback to the team as well as a reason for why they chose that particular team for that particular spot in their ranking.
 The results of the votes will be revealed on the big screen.
-The feedback and nomination reasons will be read out loud during the reveal.
+The feedback and nomination reasons may be read out loud during the reveal.
 
 ## Recent Winners
+
+2025
+
+1. _OOTD_ (M. Kallergis, J. Meric, C. Mobius, B. Pitu, C. Steinhauser, S. Taga, A. Unluer)
+2. _MySwissDorm_ (G. Baroudi, M. Bogli, R. Elmallah, M. Kanaan, A. Reymond, S. Urrea Bordones, K. Younes)
+3. _EPFL-Life_ (A. Bozyaka, K. Hampson-Bahia, A. Keleschovsky, G. Onsberg, M. Rico Calvo de Mora, M. Sura, A. Vico Sánchez)
 
 2024 (Fall)
 

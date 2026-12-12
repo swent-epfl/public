@@ -1,6 +1,6 @@
 # EPFL CS-311 _The Software Enterprise: From Ideas to Products_
 
-_Last updated: November 13, 2026_
+_Last updated: December 12, 2026_
 
 ## Table of Contents
 
