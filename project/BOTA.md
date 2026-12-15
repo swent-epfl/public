@@ -52,24 +52,21 @@ If you do not wish to be video-recorded, please find an alternate team member to
 
 ## Participation
 
-Coaches will nominate specific teams for participation.
-Nominated teams are free to refuse to participate.
-If you wish to participate in the BOTA, announce it to your coaches several weeks in advance, and they will make a decision.
+We encourage each and every team to participate, but this is not compulsory.
+If you have doubts, please discuss with your coaches.
+To register for the BOTA, please follow the instructions [here](https://moodle.epfl.ch/mod/forum/discuss.php?d=131656).
 
 By default, only two members of each team can be on stage for the demo, and they should interact.
 We will provide two lapel mics, one for each presenter.
 However, if you need an exception (e.g., because of your demo script, or you need people to help with setup), no problem, just clear it with the staff beforehand.
 The entire team should attend the event and support their teammates.
 
-All teams participating in the BOTA are required to send to swent-staff@dslab.org one screenshot that is representative of their app at the latest by 13:00 the day before BOTA. 
-This screenshot will be used to identify your app for the audience and the judges.
-
 ## Audience
 
 The BOTA will be attended by SwEnt students as well as external participants from across all walks of life.
 You are encouraged to invite friends and family to the BOTA.
 
-Everyone who comes to the BOTA will receive a SwEnt sticker for their laptop.
+Everyone who comes to the BOTA will receive a cool SwEnt sticker for their laptop.
 We hope all students in SwEnt will come, including those whose teams are not demo-ing their app.
 
 ## The Prizes
